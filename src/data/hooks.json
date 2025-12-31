@@ -1,0 +1,110 @@
+[
+  {
+    "id": "1",
+    "name": "Dangerous Command Blocker",
+    "description": "Blocks dangerous shell commands like rm -rf, git reset --hard, and prevents access to .env files",
+    "category": "security",
+    "repoUrl": "https://github.com/disler/claude-code-hooks-mastery",
+    "author": "disler",
+    "tags": ["security", "blocking", "shell"]
+  },
+  {
+    "id": "2",
+    "name": "Auto Prettier",
+    "description": "Automatically formats TypeScript and JavaScript files after edits using Prettier",
+    "category": "formatting",
+    "repoUrl": "https://github.com/example/auto-prettier-hook",
+    "author": "example",
+    "tags": ["formatting", "prettier", "typescript"]
+  },
+  {
+    "id": "3",
+    "name": "Desktop Notifier",
+    "description": "Sends native desktop notifications when Claude needs input or completes a task",
+    "category": "notifications",
+    "repoUrl": "https://github.com/example/claude-notifier",
+    "author": "example",
+    "tags": ["notifications", "macos", "desktop"]
+  },
+  {
+    "id": "4",
+    "name": "Command Logger",
+    "description": "Logs all executed commands to a file for compliance auditing and debugging",
+    "category": "logging",
+    "repoUrl": "https://github.com/example/command-logger",
+    "author": "example",
+    "tags": ["logging", "audit", "compliance"]
+  },
+  {
+    "id": "5",
+    "name": "Commit Message Enforcer",
+    "description": "Validates commit messages follow conventional commits format before allowing commits",
+    "category": "git",
+    "repoUrl": "https://github.com/EvanL1/claude-code-hooks",
+    "author": "EvanL1",
+    "tags": ["git", "commits", "validation"]
+  },
+  {
+    "id": "6",
+    "name": "TypeScript Strict Checker",
+    "description": "Runs TypeScript compiler in strict mode after file changes to catch type errors early",
+    "category": "validation",
+    "repoUrl": "https://github.com/example/ts-strict-hook",
+    "author": "example",
+    "tags": ["typescript", "validation", "types"]
+  },
+  {
+    "id": "7",
+    "name": "Secret Scanner",
+    "description": "Scans code for accidentally committed secrets, API keys, and credentials before allowing commits",
+    "category": "security",
+    "repoUrl": "https://github.com/example/secret-scanner-hook",
+    "author": "example",
+    "tags": ["security", "secrets", "scanning"]
+  },
+  {
+    "id": "8",
+    "name": "ESLint Auto-Fix",
+    "description": "Automatically runs ESLint with --fix flag on modified JavaScript and TypeScript files",
+    "category": "formatting",
+    "repoUrl": "https://github.com/example/eslint-autofix-hook",
+    "author": "example",
+    "tags": ["formatting", "eslint", "linting"]
+  },
+  {
+    "id": "9",
+    "name": "Slack Notifier",
+    "description": "Posts updates to a Slack channel when Claude completes significant tasks or needs attention",
+    "category": "notifications",
+    "repoUrl": "https://github.com/example/slack-notifier-hook",
+    "author": "example",
+    "tags": ["notifications", "slack", "webhook"]
+  },
+  {
+    "id": "10",
+    "name": "Git Branch Protector",
+    "description": "Prevents direct commits to main/master branch, enforcing pull request workflow",
+    "category": "git",
+    "repoUrl": "https://github.com/example/branch-protector-hook",
+    "author": "example",
+    "tags": ["git", "branch", "protection"]
+  },
+  {
+    "id": "11",
+    "name": "JSON Validator",
+    "description": "Validates JSON files for syntax errors and schema compliance before saving",
+    "category": "validation",
+    "repoUrl": "https://github.com/example/json-validator-hook",
+    "author": "example",
+    "tags": ["validation", "json", "schema"]
+  },
+  {
+    "id": "12",
+    "name": "Session Logger",
+    "description": "Creates detailed logs of all Claude interactions for debugging and audit trails",
+    "category": "logging",
+    "repoUrl": "https://github.com/example/session-logger-hook",
+    "author": "example",
+    "tags": ["logging", "session", "audit"]
+  }
+]
